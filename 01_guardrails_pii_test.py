@@ -15,8 +15,8 @@ prompt_sensitif = log['raw_prompt']
 print(f"=== INPUT PROMPT DENGAN DATA SENSITIF PII ===")
 print(prompt_sensitif)
 
-# Ganti dengan Guardrail ID Anda yang sudah dibuat di Console
-GUARDRAIL_ID = "YOUR_GUARDRAIL_ID" 
+# Guardrail di akun AWS 220784048388 (us-east-1)
+GUARDRAIL_ID = "arn:aws:bedrock:us-east-1:220784048388:guardrail/aqnkbzu0z33p"
 GUARDRAIL_VERSION = "DRAFT"
 
 payload = {
